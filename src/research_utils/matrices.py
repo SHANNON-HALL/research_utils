@@ -111,3 +111,9 @@ def is_circulant(matrix: NDArray[np.complex128], tol: float = EPS) -> bool:
 def is_hermitian(matrix: NDArray[np.complex128], tol: float = EPS) -> bool:
     """Check if the given matrix is Hermitian."""
     return np.allclose(matrix, matrix.conj().T, atol=tol)
+
+
+def is_unitary(matrix: NDArray[np.complex128], tol: float = EPS) -> bool:
+    """Check if the given matrix is unitary."""
+    n = matrix.shape[0]
+    return np.allclose(matrix @ matrix.conj().T, np.identity(n), atol=tol)

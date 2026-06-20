@@ -10,6 +10,7 @@ from .matrices import (
     is_circulant,
     is_hermitian,
     is_scalar,
+    is_unitary,
 )
 from .hadamard import defect, is_hadamard, all_hadamard, group_defect, tr
 from .linalg import commutator, commute
@@ -37,4 +38,5 @@ __all__ = [
     "generate_projections",
     "tr",
     "is_scalar",
+    "is_unitary",
 ]
